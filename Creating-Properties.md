@@ -34,7 +34,7 @@ All of this information combined make multiples class useful, even if you can im
 Once your class is ready to use, don't forget to **register your property** inside ItemCreator. Use the following method to do so:
 
 ```java
-
+api.registerProperty(new YourPropertyClass());
 ```
 
 ## Example (lores)
