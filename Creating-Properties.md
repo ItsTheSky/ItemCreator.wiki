@@ -1,3 +1,5 @@
+## Introduction
+
 Property defines values that an item can have.
 
 They could edit the item in different ways:
@@ -7,6 +9,8 @@ They could edit the item in different ways:
 * etc ...
 
 In addition, a property can be either **Simple** (one value, like the name) or **Multiple** (two or more values, like lores).
+
+## Base Properties
 
 All of this information combined make multiples class useful, even if you can implement your own custom property using `ItemProperty`:
 
@@ -24,6 +28,16 @@ All of this information combined make multiples class useful, even if you can im
 * `SimpleStateProperty` (true / false property, like ItemCreatorTag)
 * `SimpleMetaStateProperty` (true / false property, like unbreakable)
 * `SimpleNBTStateProperty` (true / false property)
+
+## Registration
+
+Once your class is ready to use, don't forget to **register your property** inside ItemCreator. Use the following method to do so:
+
+```java
+
+```
+
+## Example (lores)
 
 Let's make a concrete example about a simple property:
 
